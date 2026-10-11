@@ -2,7 +2,7 @@
 
 # Kasabu Nikhil Goud
 
-<p><font size="4">CS Student · Full-Stack Developer · App Developer · AI Enthusiast</font></p>
+<p><font size="4">CS Student · Full-Stack Developer · App Developer · AI Engineer</font></p>
 
 <p><font size="4"><a href="mailto:kasabunikil@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/kasabunikhilgoud/">LinkedIn</a> · <a href="https://x.com/NikhilKasabu">X</a> · <a href="https://kasabunikhilgoud.online">Portfolio</a> · <a href="https://leetcode.com/u/Kasabu_Nikhil_Goud/">LeetCode</a></font></p>
 
