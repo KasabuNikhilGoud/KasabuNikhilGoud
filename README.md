@@ -12,4 +12,4 @@
 
 ### Projects
 
-<p><font size="4">— I will update shortly.</font></p>
+<p><font size="4">— I will update it shortly.</font></p>
