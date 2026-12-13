@@ -8,8 +8,6 @@
 
 <p><font size="5">I'm a Computer Science student who turns ideas into real products. I focus on <strong>clean design, useful applications, and AI-assisted experiences</strong>. The result is <strong>simple software that just works</strong>. I'm <strong>open to collaboration</strong>.</font></p>
 
-<img src="https://komarev.com/ghpvc/?username=KasabuNikhilGoud&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-
 </div>
 
 ### Projects
