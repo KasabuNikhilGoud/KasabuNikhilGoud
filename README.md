@@ -14,7 +14,7 @@
 
 ### Achievements
 
-<p><sub>Hackathons, security research, and national certifications.</sub></p>
+<p><font size="3">Hackathons, security research, and national certifications.</font></p>
 
 <br/>
 
