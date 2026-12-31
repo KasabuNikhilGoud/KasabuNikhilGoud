@@ -57,7 +57,7 @@
       <p align="center"><sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub></p>
       <div align="left">
       <ul>
-        <li>PAN-India 36-hour authorized security assessment of BOSS OS (Bharat Operating System Solutions)</li>
+        <li>PAN-India 36-hour authorized security assessment of BOSS OS (Bharat Operating System Solutions) with Team Kernel Knights (5 members)</li>
         <li>Submitted <b>11 vulnerability findings</b>, all evaluated by the C-DAC jury</li>
         <li>Findings across authentication, package management, and system layers</li>
       </ul>
