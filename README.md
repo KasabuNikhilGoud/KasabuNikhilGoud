@@ -23,7 +23,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 1st Prize — HackathonZ 2026</h4>
-      <p align="center"><sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub></p>
+      <p align="center"><font size="3">Malla Reddy University (Hack2Hire) · July 17–18, 2026</font></p>
       <div align="left">
       <ul>
         <li>Won <b>1st Prize in Web Development</b> among 500+ teams with Team Kernel Knights (5 members)</li>
@@ -35,7 +35,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 6th of 260+ Teams — LaunchPadX 2026</h4>
-      <p align="center"><sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub></p>
+      <p align="center"><font size="3">SNIST &amp; VetriaAI · August 22–23, 2026</font></p>
       <div align="left">
       <ul>
         <li>Ranked <b>6th out of 260+ teams</b> (Top 2.3%) with Team Kernel Knights (5 members), among 1,200+ participants nationwide</li>
@@ -49,7 +49,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> C-DAC BOSS OS Bug Bounty 2026</h4>
-      <p align="center"><sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub></p>
+      <p align="center"><font size="3">Centre for Development of Advanced Computing · July 7–8, 2026</font></p>
       <div align="left">
       <ul>
         <li>PAN-India 36-hour authorized security assessment of BOSS OS (Bharat Operating System Solutions) with Team Kernel Knights (5 members)</li>
@@ -60,7 +60,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NPTEL Certifications — IIT Kharagpur</h4>
-      <p align="center"><sub>Ministry of Education, Govt. of India · 2025</sub></p>
+      <p align="center"><font size="3">Ministry of Education, Govt. of India · 2025</font></p>
       <div align="left">
       <ul>
         <li><b>Programming in Java</b> — 84% (Elite + Silver)</li>
@@ -73,7 +73,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Smart India Hackathon — National Level</h4>
-      <p align="center"><sub>Team Kernel Knights (6 members) · September 2026</sub></p>
+      <p align="center"><font size="3">Team Kernel Knights (6 members) · September 2026</font></p>
       <div align="left">
       <ul>
         <li>Qualified at the national level on a ministry problem statement</li>
@@ -84,7 +84,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> MSME Idea Hackathon — Stage 2</h4>
-      <p align="center"><sub>Ministry of MSME Incubation · August 2026</sub></p>
+      <p align="center"><font size="3">Ministry of MSME Incubation · August 2026</font></p>
       <div align="left">
       <ul>
         <li>Shortlisted for <b>Stage 2</b> at the national level with Team Kernel Knights (5 members)</li>
@@ -97,7 +97,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NNRG Campus App — Indus Appstore</h4>
-      <p align="center"><sub>NNRG College · September 2025</sub></p>
+      <p align="center"><font size="3">NNRG College · September 2025</font></p>
       <div align="left">
       <ul>
         <li>Shipped the cross-platform NNRG Campus App to <b>Indus Appstore</b></li>
@@ -108,8 +108,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Lead Platform Architect — Tech Fest 2026</h4>
-      <p align="center"><sub>NNRG College · February 2026</sub></p>
-      <p align="center"><img src="https://img.shields.io/badge/LIVE-Built_%26_Deployed_%C2%B7_Real_Users-2ea44f?style=for-the-badge" alt="Live — Built &amp; Deployed · Real Users" /></p>
+      <p align="center"><font size="3">NNRG College · February 2026</font></p>
       <div align="left">
       <ul>
         <li>Led the live single-source-of-truth platform across <b>29 events</b></li>
