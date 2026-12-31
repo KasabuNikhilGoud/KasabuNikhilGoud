@@ -27,7 +27,7 @@
       <p align="center"><sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub></p>
       <div align="left">
       <ul>
-        <li>Won <b>1st Prize in Web Development</b> with Team Kernel Knights (5 members)</li>
+        <li>Won <b>1st Prize in Web Development</b> among 500+ teams with Team Kernel Knights (5 members)</li>
         <li>National 24-hour hackathon</li>
         <li>Built <b>TruthLens AI</b> — a media transparency and narrative verification platform</li>
         <li>Extracts core factual assertions and identifies publisher bias using NLP pipelines</li>
