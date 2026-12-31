@@ -16,88 +16,122 @@
 
 <p><sub>Hackathons, security research, and national certifications.</sub></p>
 
+<br/>
+
 <div align="center">
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>1st Prize — HackathonZ 2026</b><br/>
-      <sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 1st Prize — HackathonZ 2026</h4>
+      <p align="center"><sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub></p>
       <div align="left">
-        • Won <b>1st Prize in Web Development</b> with Team Kernel Knights (5 members)<br/>
-        • National 24-hour hackathon<br/>
-        • Built <b>TruthLens AI</b> — a media transparency and narrative verification platform<br/>
-        • Extracts core factual assertions and identifies publisher bias using NLP pipelines
+      <ul>
+        <li>Won <b>1st Prize in Web Development</b> with Team Kernel Knights (5 members)</li>
+        <li>National 24-hour hackathon</li>
+        <li>Built <b>TruthLens AI</b> — a media transparency and narrative verification platform</li>
+        <li>Extracts core factual assertions and identifies publisher bias using NLP pipelines</li>
+      </ul>
       </div>
+      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>6th of 260+ Teams — LaunchPadX 2026</b><br/>
-      <sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 6th of 260+ Teams — LaunchPadX 2026</h4>
+      <p align="center"><sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub></p>
       <div align="left">
-        • Ranked <b>6th out of 260+ teams</b> (Top 2.3%), with 1,200+ participants nationwide<br/>
-        • Built <b>Life Admin AI</b> — an autonomous AI execution agent<br/>
-        • Leverages the Model Context Protocol (MCP) for active cross-app actions<br/>
-        • Automates calendars, email, and daily workflows
+      <ul>
+        <li>Ranked <b>6th out of 260+ teams</b> (Top 2.3%), with 1,200+ participants nationwide</li>
+        <li>Built <b>Life Admin AI</b> — an autonomous AI execution agent</li>
+        <li>Leverages the Model Context Protocol (MCP) for active cross-app actions</li>
+        <li>Automates calendars, email, and daily workflows</li>
+      </ul>
       </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>C-DAC BOSS OS Bug Bounty 2026</b><br/>
-      <sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub>
-      <div align="left">
-        • PAN-India 36-hour authorized security assessment of BOSS OS (Bharat Operating System Solutions)<br/>
-        • Submitted <b>11 vulnerability findings</b>, all evaluated by the C-DAC jury<br/>
-        • Findings across authentication, package management, and system layers
-      </div>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>NPTEL Certifications — IIT Kharagpur</b><br/>
-      <sub>Ministry of Education, Govt. of India · 2025</sub>
-      <div align="left">
-        • <b>Programming in Java</b> — 84% (Elite + Silver)<br/>
-        • <b>Database Management Systems</b> — 68% (Elite)<br/>
-        • <b>Problem Solving Through Programming in C</b> — 60% (Elite)
-      </div>
+      <br/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>Smart India Hackathon — National Level</b><br/>
-      <sub>Team Kernel Knights · September 2026</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> C-DAC BOSS OS Bug Bounty 2026</h4>
+      <p align="center"><sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub></p>
       <div align="left">
-        • Qualified at the national level on a ministry problem statement<br/>
-        • Built an AI/ML health vital tracking system<br/>
-        • Automated emergency alerts for hospitals and emergency contacts
+      <ul>
+        <li>PAN-India 36-hour authorized security assessment of BOSS OS (Bharat Operating System Solutions)</li>
+        <li>Submitted <b>11 vulnerability findings</b>, all evaluated by the C-DAC jury</li>
+        <li>Findings across authentication, package management, and system layers</li>
+      </ul>
       </div>
+      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>MSME Idea Hackathon — Stage 2</b><br/>
-      <sub>Ministry of MSME Incubation · August 2026</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NPTEL Certifications — IIT Kharagpur</h4>
+      <p align="center"><sub>Ministry of Education, Govt. of India · 2025</sub></p>
       <div align="left">
-        • Shortlisted for <b>Stage 2</b> at the national level<br/>
-        • Innovation proposal under the Ministry of MSME incubation grant scheme<br/>
-        • Reached the national shortlist among government-backed ideas
+      <ul>
+        <li><b>Programming in Java</b> — 84% (Elite + Silver)</li>
+        <li><b>Database Management Systems</b> — 68% (Elite)</li>
+        <li><b>Problem Solving Through Programming in C</b> — 60% (Elite)</li>
+      </ul>
       </div>
+      <br/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>NNRG Campus App — Indus Appstore</b><br/>
-      <sub>NNRG College · September 2025</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Smart India Hackathon — National Level</h4>
+      <p align="center"><sub>Team Kernel Knights · September 2026</sub></p>
       <div align="left">
-        • Shipped the cross-platform NNRG Campus App to <b>Indus Appstore</b><br/>
-        • Built in a 24-hour sprint with Flutter + Supabase/Firebase<br/>
-        • Delivered on PhonePe's Indus Appstore
+      <ul>
+        <li>Qualified at the national level on a ministry problem statement</li>
+        <li>Built an AI/ML health vital tracking system</li>
+        <li>Automated emergency alerts for hospitals and emergency contacts</li>
+      </ul>
       </div>
+      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> <b>Lead Platform Architect — Tech Fest 2026</b><br/>
-      <sub>NNRG College · February 2026</sub>
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> MSME Idea Hackathon — Stage 2</h4>
+      <p align="center"><sub>Ministry of MSME Incubation · August 2026</sub></p>
       <div align="left">
-        • Led the live single-source-of-truth platform across <b>29 events</b><br/>
-        • Handled <b>1,000+ registrations</b> with zero downtime<br/>
-        • Reduced query load by 40% via PostgreSQL indexing
+      <ul>
+        <li>Shortlisted for <b>Stage 2</b> at the national level</li>
+        <li>Innovation proposal under the Ministry of MSME incubation grant scheme</li>
+        <li>Reached the national shortlist among government-backed ideas</li>
+      </ul>
       </div>
+      <br/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NNRG Campus App — Indus Appstore</h4>
+      <p align="center"><sub>NNRG College · September 2025</sub></p>
+      <div align="left">
+      <ul>
+        <li>Shipped the cross-platform NNRG Campus App to <b>Indus Appstore</b></li>
+        <li>Built in a 24-hour sprint with Flutter + Supabase/Firebase</li>
+        <li>Delivered on PhonePe's Indus Appstore</li>
+      </ul>
+      </div>
+      <br/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br/>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Lead Platform Architect — Tech Fest 2026</h4>
+      <p align="center"><sub>NNRG College · February 2026</sub></p>
+      <div align="left">
+      <ul>
+        <li>Led the live single-source-of-truth platform across <b>29 events</b></li>
+        <li>Handled <b>1,000+ registrations</b> with zero downtime</li>
+        <li>Reduced query load by 40% via PostgreSQL indexing</li>
+      </ul>
+      </div>
+      <br/>
     </td>
   </tr>
 </table>
