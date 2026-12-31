@@ -82,7 +82,7 @@
     <td width="50%" align="center" valign="top">
       <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Smart India Hackathon — National Level</h4>
-      <p align="center"><sub>Team Kernel Knights · September 2026</sub></p>
+      <p align="center"><sub>Team Kernel Knights (6 members) · September 2026</sub></p>
       <div align="left">
       <ul>
         <li>Qualified at the national level on a ministry problem statement</li>
@@ -98,7 +98,7 @@
       <p align="center"><sub>Ministry of MSME Incubation · August 2026</sub></p>
       <div align="left">
       <ul>
-        <li>Shortlisted for <b>Stage 2</b> at the national level</li>
+        <li>Shortlisted for <b>Stage 2</b> at the national level with Team Kernel Knights (5 members)</li>
         <li>Innovation proposal under the Ministry of MSME incubation grant scheme</li>
         <li>Reached the national shortlist among government-backed ideas</li>
       </ul>
