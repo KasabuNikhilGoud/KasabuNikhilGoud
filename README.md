@@ -109,6 +109,7 @@
     <td width="50%" align="center" valign="top">
       <h4 align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Lead Platform Architect — Tech Fest 2026</h4>
       <p align="center"><sub>NNRG College · February 2026</sub></p>
+      <p align="center"><img src="https://img.shields.io/badge/LIVE-Built_%26_Deployed_%C2%B7_Real_Users-2ea44f?style=for-the-badge" alt="Live — Built &amp; Deployed · Real Users" /></p>
       <div align="left">
       <ul>
         <li>Led the live single-source-of-truth platform across <b>29 events</b></li>
