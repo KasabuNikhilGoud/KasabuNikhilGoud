@@ -23,8 +23,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">1st Prize — HackathonZ 2026</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 1st Prize — HackathonZ 2026</h4>
       <p align="center"><sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub></p>
       <div align="left">
       <ul>
@@ -38,8 +37,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">6th of 260+ Teams — LaunchPadX 2026</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 6th of 260+ Teams — LaunchPadX 2026</h4>
       <p align="center"><sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub></p>
       <div align="left">
       <ul>
@@ -55,8 +53,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">C-DAC BOSS OS Bug Bounty 2026</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> C-DAC BOSS OS Bug Bounty 2026</h4>
       <p align="center"><sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub></p>
       <div align="left">
       <ul>
@@ -69,8 +66,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">NPTEL Certifications — IIT Kharagpur</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NPTEL Certifications — IIT Kharagpur</h4>
       <p align="center"><sub>Ministry of Education, Govt. of India · 2025</sub></p>
       <div align="left">
       <ul>
@@ -85,8 +81,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">Smart India Hackathon — National Level</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Smart India Hackathon — National Level</h4>
       <p align="center"><sub>Team Kernel Knights · September 2026</sub></p>
       <div align="left">
       <ul>
@@ -99,8 +94,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">MSME Idea Hackathon — Stage 2</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> MSME Idea Hackathon — Stage 2</h4>
       <p align="center"><sub>Ministry of MSME Incubation · August 2026</sub></p>
       <div align="left">
       <ul>
@@ -115,8 +109,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">NNRG Campus App — Indus Appstore</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NNRG Campus App — Indus Appstore</h4>
       <p align="center"><sub>NNRG College · September 2025</sub></p>
       <div align="left">
       <ul>
@@ -129,8 +122,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <br/>
-      <img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=28&height=28" width="28" height="28" alt="" />
-      <h4 align="center">Lead Platform Architect — Tech Fest 2026</h4>
+      <h4 align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Lead Platform Architect — Tech Fest 2026</h4>
       <p align="center"><sub>NNRG College · February 2026</sub></p>
       <div align="left">
       <ul>
