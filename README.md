@@ -41,7 +41,7 @@
       <p align="center"><sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub></p>
       <div align="left">
       <ul>
-        <li>Ranked <b>6th out of 260+ teams</b> (Top 2.3%), with 1,200+ participants nationwide</li>
+        <li>Ranked <b>6th out of 260+ teams</b> (Top 2.3%) with Team Kernel Knights (5 members), among 1,200+ participants nationwide</li>
         <li>Built <b>Life Admin AI</b> — an autonomous AI execution agent</li>
         <li>Leverages the Model Context Protocol (MCP) for active cross-app actions</li>
         <li>Automates calendars, email, and daily workflows</li>
