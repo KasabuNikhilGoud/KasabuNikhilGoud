@@ -22,7 +22,6 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/trophy.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 1st Prize — HackathonZ 2026</h4>
       <p align="center"><sub>Malla Reddy University (Hack2Hire) · July 17–18, 2026</sub></p>
       <div align="left">
@@ -33,10 +32,8 @@
         <li>Extracts core factual assertions and identifies publisher bias using NLP pipelines</li>
       </ul>
       </div>
-      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/medal.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> 6th of 260+ Teams — LaunchPadX 2026</h4>
       <p align="center"><sub>SNIST &amp; VetriaAI · August 22–23, 2026</sub></p>
       <div align="left">
@@ -47,12 +44,10 @@
         <li>Automates calendars, email, and daily workflows</li>
       </ul>
       </div>
-      <br/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/shield-check.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> C-DAC BOSS OS Bug Bounty 2026</h4>
       <p align="center"><sub>Centre for Development of Advanced Computing · July 7–8, 2026</sub></p>
       <div align="left">
@@ -62,10 +57,8 @@
         <li>Findings across authentication, package management, and system layers</li>
       </ul>
       </div>
-      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NPTEL Certifications — IIT Kharagpur</h4>
       <p align="center"><sub>Ministry of Education, Govt. of India · 2025</sub></p>
       <div align="left">
@@ -75,12 +68,10 @@
         <li><b>Problem Solving Through Programming in C</b> — 60% (Elite)</li>
       </ul>
       </div>
-      <br/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Smart India Hackathon — National Level</h4>
       <p align="center"><sub>Team Kernel Knights (6 members) · September 2026</sub></p>
       <div align="left">
@@ -90,10 +81,8 @@
         <li>Automated emergency alerts for hospitals and emergency contacts</li>
       </ul>
       </div>
-      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/rocket.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> MSME Idea Hackathon — Stage 2</h4>
       <p align="center"><sub>Ministry of MSME Incubation · August 2026</sub></p>
       <div align="left">
@@ -103,12 +92,10 @@
         <li>Reached the national shortlist among government-backed ideas</li>
       </ul>
       </div>
-      <br/>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/smartphone.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> NNRG Campus App — Indus Appstore</h4>
       <p align="center"><sub>NNRG College · September 2025</sub></p>
       <div align="left">
@@ -118,10 +105,8 @@
         <li>Delivered on PhonePe's Indus Appstore</li>
       </ul>
       </div>
-      <br/>
     </td>
     <td width="50%" align="center" valign="top">
-      <br/>
       <h4 align="center"><img src="https://api.iconify.design/lucide/users.svg?color=%236e6e73&width=22&height=22" width="22" height="22" alt="" /> Lead Platform Architect — Tech Fest 2026</h4>
       <p align="center"><sub>NNRG College · February 2026</sub></p>
       <div align="left">
@@ -131,7 +116,6 @@
         <li>Reduced query load by 40% via PostgreSQL indexing</li>
       </ul>
       </div>
-      <br/>
     </td>
   </tr>
 </table>
