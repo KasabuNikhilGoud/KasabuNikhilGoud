@@ -12,9 +12,9 @@
 
 <br/>
 
-<h2 align="center">Achievements</h2>
+### Achievements
 
-<p align="center"><sub>Hackathons, security research, and national certifications.</sub></p>
+<p><sub>Hackathons, security research, and national certifications.</sub></p>
 
 <br/>
 
